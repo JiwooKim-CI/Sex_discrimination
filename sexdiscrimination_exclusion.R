@@ -41,7 +41,7 @@ make_dataset <- function(job_counts, gender_counts) {
 job_1 <- data.frame(
   job = c(
     rep(1, 205), rep(2, 182), rep(3, 7), rep(4, 20),
-    rep(1, 7),   rep(2, 19),  rep(4, 151)
+    rep(1, 7),   rep(3, 19),  rep(4, 151)
   ),
   gender = c(rep(1, 414), rep(2, 177))
 )
